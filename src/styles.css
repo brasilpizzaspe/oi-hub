@@ -81,7 +81,8 @@ body,.store{background:#fff;color:#173b2c}
 .experience-link{display:inline-flex;align-items:center;gap:10px;margin-top:5px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#f0ce79}
 @media(max-width:850px){.experience-card{min-height:250px}}
 @media(max-width:600px){.experience-section{padding:54px 0 20px}.experience-heading h2{font-size:36px}.experience-grid{grid-template-columns:1fr;gap:12px}.experience-card,.experience-card:nth-child(3){grid-column:auto;min-height:230px;padding:22px}.experience-card strong{font-size:34px}}
-@media(prefers-reduced-motion:reduce){.experience-card{transition:none}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .experience-card{transition:none}
 
 /* ============================================================
    HERO CINEMATOGRÁFICO — Brasil Pizzas
@@ -247,12 +248,9 @@ body,.store{background:#fff;color:#173b2c}
 }
 @media(max-width:480px){.hero-menu a.active{display:none}.hero-menu a{padding:8px 10px;font-size:11.5px}}
 @keyframes heroStageInMobile{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){
-  .hero-stage,.hero-reveal,.pick{animation:none;opacity:1}
-  .hero-reveal{transform:none}
-  .hero-seal svg,.hero-float,.hero-bag.has-items{animation:none}\n  .hero-bag-flame{animation:bagFlameGlow 1.4s ease-in-out infinite alternate}
-  .hero-cta,.hero-cta:before,.hero-ghost,.pick-mini,.hero-bag{transition:none}
-}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .hero-stage,html[data-motion="reduced"] .hero-reveal,html[data-motion="reduced"] .pick{animation:none;opacity:1}html[data-motion="reduced"] .hero-reveal{transform:none}html[data-motion="reduced"] .hero-seal svg,html[data-motion="reduced"] .hero-float,html[data-motion="reduced"] .hero-bag.has-items{animation:none}html[data-motion="reduced"] .hero-bag-flame{animation:bagFlameGlow 1.4s ease-in-out infinite alternate}html[data-motion="reduced"] .hero-cta,html[data-motion="reduced"] .hero-cta:before,html[data-motion="reduced"] .hero-ghost,html[data-motion="reduced"] .pick-mini,html[data-motion="reduced"] .hero-bag{transition:none}
+
 
 
 /* Sacola flutuante 3D — Brasil Pizzas */
@@ -282,11 +280,9 @@ body,.store{background:#fff;color:#173b2c}
   .hero-picks .pick-mini:hover{transform:none}
   .cart-panel{animation-name:cartPanelIn}
 }
-@media(prefers-reduced-motion:reduce){
-  .overlay,.cart-panel{animation:none}
-  .hero-picks{scroll-behavior:auto}
-  .hero-picks .pick,.hero-picks .pick-mini,.hero-picks-nav button{transition:none}
-}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .overlay,html[data-motion="reduced"] .cart-panel{animation:none}html[data-motion="reduced"] .hero-picks{scroll-behavior:auto}html[data-motion="reduced"] .hero-picks .pick,html[data-motion="reduced"] .hero-picks .pick-mini,html[data-motion="reduced"] .hero-picks-nav button{transition:none}
+
 
 
 /* Continuidade de navegação e transições entre áreas */
@@ -311,11 +307,9 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
   .hero-picks{scroll-snap-type:x mandatory;scroll-padding-inline:20px}
   .hero-picks .pick,.hero-picks .pick-mini{scroll-snap-align:start}
 }
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .checkout-modal,.cart-lines,.empty-cart,.cart-total{animation:none}
-  .product-card,.product-photo,.hero-menu a,.hero-brand,.hero-bag,.floating-cart,.icon-btn,.quantity button,.tab,.product-bottom button,.pick-foot button{transition:none}
-}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] html{scroll-behavior:auto}html[data-motion="reduced"] .checkout-modal,html[data-motion="reduced"] .cart-lines,html[data-motion="reduced"] .empty-cart,html[data-motion="reduced"] .cart-total{animation:none}html[data-motion="reduced"] .product-card,html[data-motion="reduced"] .product-photo,html[data-motion="reduced"] .hero-menu a,html[data-motion="reduced"] .hero-brand,html[data-motion="reduced"] .hero-bag,html[data-motion="reduced"] .floating-cart,html[data-motion="reduced"] .icon-btn,html[data-motion="reduced"] .quantity button,html[data-motion="reduced"] .tab,html[data-motion="reduced"] .product-bottom button,html[data-motion="reduced"] .pick-foot button{transition:none}
+
 
 
 /* Carrossel contínuo de pizzas no destaque: navegação por gesto/rolagem */
@@ -371,9 +365,9 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
   }
   .hero-picks .pick-main .pick-photo{height:108px}
 }
-@media(prefers-reduced-motion:reduce){
-  .hero-picks{scroll-behavior:auto}
-}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .hero-picks{scroll-behavior:auto}
+
 
 
 /* Sugestão opcional de bebida antes do checkout */
@@ -396,7 +390,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 .drink-suggestion-skip{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:48px;margin-top:8px;padding:10px 14px;border:1px solid #d6ad48;border-radius:999px;background:#fff;color:#174d38;font-size:12px;font-weight:800;cursor:pointer;transition:background .2s,transform .2s}
 .drink-suggestion-skip:hover{background:#fbf6e9;transform:translateY(-1px)}
 @media(max-width:600px){.drink-suggestion-backdrop{padding:12px}.drink-suggestion{padding:28px 18px 20px;border-radius:20px;max-height:90vh}.drink-suggestion h2{font-size:25px}.drink-suggestion-card{flex-basis:168px}.drink-suggestion-photo{height:106px}.drink-suggestion-skip{font-size:11px}}
-@media(prefers-reduced-motion:reduce){.drink-suggestion-backdrop,.drink-suggestion{animation:none}.drink-suggestion-close,.drink-suggestion-info>button,.drink-suggestion-skip{transition:none}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .drink-suggestion-backdrop,html[data-motion="reduced"] .drink-suggestion{animation:none}html[data-motion="reduced"] .drink-suggestion-close,html[data-motion="reduced"] .drink-suggestion-info>button,html[data-motion="reduced"] .drink-suggestion-skip{transition:none}
 
 
 /* Ajuste do Hero: vídeo livre e vitrine posicionada abaixo */
@@ -410,7 +405,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 .hero-picks::-webkit-scrollbar{display:none}
 .hero-picks .pick{scroll-snap-align:none;flex:0 0 220px;width:220px}
 @media(max-width:760px){.hero-picks .pick{flex:0 0 230px;width:230px}.hero-picks{scroll-snap-type:none}}
-@media(prefers-reduced-motion:reduce){.hero-picks{scroll-behavior:auto}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .hero-picks{scroll-behavior:auto}
 
 @media(max-width:760px){.hero-cinematic{min-height:0}.hero-stage{top:auto;height:auto}}
 
@@ -446,7 +442,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 .cart-addon-info>small{font-size:11px;color:#758078}
 .cart-addon>button{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border:0;border-radius:50%;background:#174d38;color:#fff;cursor:pointer;transition:background .2s,transform .2s}
 .cart-addon>button:hover{background:#103b2b;transform:scale(1.05)}
-@media(prefers-reduced-motion:reduce){.hero-picks{scroll-behavior:auto}.cart-addon>button{transition:none}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .hero-picks{scroll-behavior:auto}html[data-motion="reduced"] .cart-addon>button{transition:none}
 
 
 /* Carrossel: navegação exclusivamente manual, com loop contínuo nos dois sentidos */
@@ -463,7 +460,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 .about-contact-button:nth-child(3){background:#d6ad48;color:#173b2c;border-color:#d6ad48}
 .about-contact-button:nth-child(3):hover{background:#e5c467}
 @media(max-width:600px){.about-contact-links{gap:8px}.about-contact-button{flex:1 1 100%;min-height:46px}}
-@media(prefers-reduced-motion:reduce){.about-contact-button{transition:none}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .about-contact-button{transition:none}
 
 /* Convite de avaliação integrado ao acompanhamento: exibido somente após entrega */
 .tracking-review-card{position:relative;overflow:hidden;margin-top:24px;padding:24px 18px 18px;border:1px solid #d6ad48;border-radius:18px;background:linear-gradient(145deg,#173b2c,#174d38 65%,#215a40);color:#fff;text-align:center;box-shadow:0 14px 34px #174d3820;animation:tracking-review-rise .65s cubic-bezier(.2,.8,.2,1) both}
@@ -483,7 +481,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 @keyframes tracking-review-star-pop{0%{opacity:0;transform:scale(.35) rotate(-20deg)}65%{opacity:1;transform:scale(1.2) rotate(5deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
 @keyframes tracking-review-glow{0%,100%{opacity:.35;transform:scale(.95)}50%{opacity:.8;transform:scale(1.08)}}
 @media(max-width:480px){.tracking-review-card{padding:22px 15px 16px}.tracking-review-star{width:30px;height:30px}.tracking-review-star svg{width:25px;height:25px}.tracking-review-card h3{font-size:17px}.tracking-review-cta{font-size:12px}}
-@media(prefers-reduced-motion:reduce){.tracking-review-card,.tracking-review-card:before,.tracking-review-star{animation:none;opacity:1;transform:none}.tracking-review-cta{transition:none}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .tracking-review-card,html[data-motion="reduced"] .tracking-review-card:before,html[data-motion="reduced"] .tracking-review-star{animation:none;opacity:1;transform:none}html[data-motion="reduced"] .tracking-review-cta{transition:none}
 
 
 /* ============================================================
@@ -738,12 +737,9 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
   .about-seal{width:92px;height:92px;left:-6px;bottom:-30px}
   .store .footer{padding:36px 0 28px}
 }
-@media(prefers-reduced-motion:reduce){
-  .bp-ribbon-track,.store .how-order:before,.store .about:before,.about-seal svg{animation:none}
-  .store .promise>div,.store .how-order-heading,.store .how-order-steps article,.store .experience-heading,.store .experience-card,
-  .store .section-heading,.store .product-card,.store .about-frame,.store .about>div:last-child{animation:none}
-  .experience-bg,.store .product-photo:before,.store .experience-card:before{transition:none}
-}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .bp-ribbon-track,html[data-motion="reduced"] .store .how-order:before,html[data-motion="reduced"] .store .about:before,html[data-motion="reduced"] .about-seal svg{animation:none}html[data-motion="reduced"] .store .promise>div,html[data-motion="reduced"] .store .how-order-heading,html[data-motion="reduced"] .store .how-order-steps article,html[data-motion="reduced"] .store .experience-heading,html[data-motion="reduced"] .store .experience-card,html[data-motion="reduced"] .store .section-heading,html[data-motion="reduced"] .store .product-card,html[data-motion="reduced"] .store .about-frame,html[data-motion="reduced"] .store .about>div:last-child{animation:none}html[data-motion="reduced"] .experience-bg,html[data-motion="reduced"] .store .product-photo:before,html[data-motion="reduced"] .store .experience-card:before{transition:none}
+
 @media(max-width:600px){.store .how-order-steps article>span{min-width:66px}.store .product-bottom{gap:6px}.store .product-bottom b{font-size:13px;line-height:1.15}}
 
 
@@ -762,10 +758,9 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
   .hero-picks .pick,.hero-picks .pick-main,.hero-picks .pick:nth-child(n){width:236px}
   .hero-picks .pick.is-active:hover{translate:0 0}
 }
-@media(prefers-reduced-motion:reduce){
-  .hero-picks{animation:none}
-  .hero-picks .pick{transition:none}
-}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .hero-picks{animation:none}html[data-motion="reduced"] .hero-picks .pick{transition:none}
+
 
 /* Minha Conta — central do cliente */
 .customer-account-modal{overflow-y:auto!important;background:#fffaf2!important;padding:clamp(16px,4vw,38px)!important}
@@ -965,7 +960,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 .customer-account-signout{border:1px solid #e1251b66!important;color:#ffb4ad!important;margin:14px 0 4px;width:100%;transition:all .3s}
 .customer-account-signout:hover{background:#e1251b!important;color:#fff!important;border-color:#e1251b!important}
 .customer-account-modal ::-webkit-scrollbar{width:8px}.customer-account-modal ::-webkit-scrollbar-thumb{background:#e9b85a44;border-radius:9px}
-@media (prefers-reduced-motion:reduce){.customer-auth-seal,.customer-account-content,.customer-auth-drawer .checkout-form,.customer-account-loading::before{animation:none!important}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .customer-auth-seal,html[data-motion="reduced"] .customer-account-content,html[data-motion="reduced"] .customer-auth-drawer .checkout-form,html[data-motion="reduced"] .customer-account-loading::before{animation:none!important}
 .customer-auth-drawer .checkout-form label{color:#e9b85a!important;opacity:1!important}
 
 /* Avatar picker - Brasil Pizzas */
@@ -1021,7 +1017,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 /* Desgaste heavy distressed: irregular manchas e cortes sutis sobre as faixas */
 .tracking-page::before,.tracking-page::after{background-image:repeating-linear-gradient(0deg,#762f2f08 0 3px,transparent 3px 11px),radial-gradient(ellipse at 15% 22%,#f8f4ec 0 5%,transparent 7%),radial-gradient(ellipse at 82% 48%,#f8f4ec 0 4%,transparent 6%),radial-gradient(ellipse at 35% 77%,#f8f4ec 0 6%,transparent 8%),linear-gradient(90deg,#762f2f0a,#762f2f19,#762f2f0a);}
 @media(max-width:640px){.tracking-page::before,.tracking-page::after{width:34px;font-size:13px;letter-spacing:.1em;opacity:.11;filter:blur(1.8px)}.tracking-page::before{left:0}.tracking-page::after{right:0}}
-@media(prefers-reduced-motion:reduce){.tracking-page::before,.tracking-page::after{animation:none!important}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .tracking-page::before,html[data-motion="reduced"] .tracking-page::after{animation:none!important}
 
 /* Correção das faixas: orientação vertical real, blur bem mais leve */
 .tracking-page::before,.tracking-page::after{top:50%;bottom:auto;width:150vh;height:84px;display:block;white-space:nowrap;overflow:visible;text-align:center;line-height:84px;letter-spacing:.2em;font-size:clamp(22px,2.8vw,34px);opacity:.14;filter:blur(.45px);background:linear-gradient(90deg,transparent,#762f2f12 18%,#762f2f1b 50%,#762f2f12 82%,transparent);box-shadow:none;}
@@ -1031,7 +1028,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 @keyframes trackingVerticalRight{from{transform:translate(50%,-50%) rotate(90deg) translateX(-3%)}to{transform:translate(50%,-50%) rotate(90deg) translateX(3%)}}
 .tracking-page::before,.tracking-page::after{background-image:repeating-linear-gradient(90deg,transparent 0 18px,#f8f4ec22 18px 20px,transparent 20px 38px),radial-gradient(ellipse at 12% 50%,#f8f4ec 0 2%,transparent 4%),radial-gradient(ellipse at 67% 50%,#f8f4ec 0 2.5%,transparent 5%),linear-gradient(90deg,transparent,#762f2f17,transparent);}
 @media(max-width:640px){.tracking-page::before,.tracking-page::after{width:120vh;height:42px;line-height:42px;font-size:16px;letter-spacing:.12em;opacity:.1;filter:blur(.35px)}.tracking-page::before{left:24px}.tracking-page::after{right:24px}}
-@media(prefers-reduced-motion:reduce){.tracking-page::before,.tracking-page::after{animation:none!important}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .tracking-page::before,html[data-motion="reduced"] .tracking-page::after{animation:none!important}
 
 /* Faixas múltiplas com movimento vertical em velocidades independentes */
 .tracking-page::before,.tracking-page::after{display:none!important;content:none!important;}
@@ -1044,7 +1042,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 .tracking-ribbon:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 24px,#f8f4ec45 24px 26px,transparent 26px 53px),radial-gradient(ellipse at 20% 15%,#f8f4ec 0 3%,transparent 5%),radial-gradient(ellipse at 80% 60%,#f8f4ec 0 2%,transparent 4%);mix-blend-mode:screen;}
 @keyframes bpRibbonScroll{0%{transform:translateY(-18%) rotate(180deg)}100%{transform:translateY(18%) rotate(180deg)}}
 @media(max-width:640px){.tracking-ribbon{width:27px;font-size:12px;letter-spacing:.1em;opacity:.08;filter:none}.tracking-ribbon:nth-child(3n){opacity:.1}}
-@media(prefers-reduced-motion:reduce){.tracking-ribbon{animation:none!important}}
+/* reduced motion: only when the visitor chooses it */
+html[data-motion="reduced"] .tracking-ribbon{animation:none!important}
 
 /* Garantir movimento visível das fitas: amplitude maior e sem desativação automática */
 .tracking-ribbons{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;}

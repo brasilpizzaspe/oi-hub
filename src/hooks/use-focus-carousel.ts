@@ -64,7 +64,7 @@ export function useFocusCarousel(ref: RefObject<HTMLDivElement | null>, count: n
     const st = s.current;
     cancelAnimationFrame(st.raf);
     const choice = ref.current?.closest<HTMLElement>("[data-motion]")?.dataset["motion"];
-    const reduced = choice ? choice === "reduced" : window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduced = (choice ?? document.documentElement.dataset["motion"]) === "reduced";
     if (reduced) {
       st.pos = st.target;
       st.vel = 0;
