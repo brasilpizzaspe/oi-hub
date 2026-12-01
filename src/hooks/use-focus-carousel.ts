@@ -63,7 +63,9 @@ export function useFocusCarousel(ref: RefObject<HTMLDivElement | null>, count: n
   const animate = useCallback(() => {
     const st = s.current;
     cancelAnimationFrame(st.raf);
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const choice = ref.current?.closest<HTMLElement>("[data-motion]")?.dataset["motion"];
+    const reduced = choice ? choice === "reduced" : window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) {
       st.pos = st.target;
       st.vel = 0;
       render();

@@ -1187,7 +1187,7 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 .tracking-panel .rounded-xl[class*="bg-[#f8f6f0]"] [class*="text-[#762f2f]"]{color:#762f2f!important}
 
 /* Explicit visitor choice can enable motion without changing device settings. */
-.store .ribbon-motion-toggle{position:absolute;right:4vw;top:50%;z-index:3;transform:translateY(-50%) rotate(1.6deg);border-radius:50%;background:var(--bp-red-deep);color:var(--bp-paper);border:1px solid var(--bp-gold);box-shadow:none}
+.store .ribbon-motion-toggle{position:absolute;right:calc(4vw + 16px);top:50%;z-index:3;transform:translateY(-50%) rotate(1.6deg);border-radius:50%;background:var(--bp-red-deep);color:var(--bp-paper);border:1px solid var(--bp-gold);box-shadow:none}
 .store .ribbon-motion-toggle:hover{background:var(--bp-red)}
 .store[data-motion="full"] .bp-ribbon-track{animation:bpMarquee 32s linear infinite;animation-timeline:auto}
 .store[data-motion="full"] .hero-seal>svg,.store[data-motion="full"] .about-seal>svg{animation:heroSpin 22s linear infinite}
