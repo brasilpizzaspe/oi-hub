@@ -1,24 +1,10 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 
-const preferenceKey = "brasilpizzas:store-motion";
-
-/** Animations run on every device by default; the visitor can pause them with the ribbon button. */
+/** Animations remain enabled across devices; the ribbon has no pause control. */
 export function useStoreMotion() {
-  const [motionAllowed, setMotionAllowed] = useState<boolean | null>(null);
   useEffect(() => {
-    let saved: string | null = null;
-    try { saved = localStorage.getItem(preferenceKey); } catch { /* Storage is optional. */ }
-    setMotionAllowed(saved !== "reduced");
+    document.documentElement.dataset["motion"] = "full";
+    try { localStorage.removeItem("brasilpizzas:store-motion"); } catch { /* Storage is optional. */ }
   }, []);
-  useEffect(() => {
-    if (motionAllowed === null) return;
-    document.documentElement.dataset["motion"] = motionAllowed ? "full" : "reduced";
-  }, [motionAllowed]);
-
-  const toggleMotion = () => {
-    const next = motionAllowed !== true;
-    try { localStorage.setItem(preferenceKey, next ? "full" : "reduced"); } catch { /* Still works for this visit. */ }
-    setMotionAllowed(next);
-  };
-  return { motionAllowed, toggleMotion };
+  return { motionAllowed: true as const };
 }
