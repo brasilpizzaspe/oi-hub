@@ -1193,3 +1193,31 @@ html[data-motion="reduced"] .tracking-ribbon{animation:none!important}
 .store[data-motion="full"] .how-order:before{animation:bpGlowDrift 14s ease-in-out infinite alternate}
 .store[data-motion="full"] .about:before{animation:bpGlowFloat 16s ease-in-out infinite alternate}
 .store[data-motion="reduced"] .bp-ribbon-track,.store[data-motion="reduced"] .hero-seal>svg,.store[data-motion="reduced"] .about-seal>svg,.store[data-motion="reduced"] .hero-float,.store[data-motion="reduced"] .how-order:before,.store[data-motion="reduced"] .about:before{animation:none}
+
+/* ---------- Minha conta (logado): acabamento final ---------- */
+.customer-account-welcome{position:relative;overflow:hidden;padding:22px!important;background:radial-gradient(120% 140% at 0 0,#e1251b33,transparent 55%),linear-gradient(135deg,#ffffff12,#ffffff04)!important;border:1px solid #e9b85a55!important}
+.customer-account-welcome:after{content:"BRASIL PIZZAS";position:absolute;right:-6px;bottom:-14px;font:400 64px/1 Anton,Impact,sans-serif;color:transparent;-webkit-text-stroke:1px #e9b85a2e;letter-spacing:.02em;pointer-events:none}
+.customer-account-welcome .customer-account-avatar{width:64px!important;height:64px!important;border:2px solid #e9b85a!important;box-shadow:0 0 0 5px #e9b85a1f,0 12px 26px -10px #e9b85a99;transition:transform .3s}
+.customer-account-welcome .customer-account-avatar:hover{transform:scale(1.06) rotate(-4deg)}
+.customer-account-welcome strong{font-size:30px!important;letter-spacing:.01em}
+.customer-account-nav{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px!important;padding:5px!important;border:1px solid #ffffff1a!important;border-radius:999px;background:#ffffff08;margin-bottom:6px}
+.customer-account-nav button{border:0!important;background:transparent!important;box-shadow:none!important;padding:10px 6px!important;color:#f7eee2b3!important;transition:background .25s,color .25s}
+.customer-account-nav button:hover{color:#fff!important;background:#ffffff0d!important}
+.customer-account-nav button.is-active{background:linear-gradient(180deg,#f2392d,#e1251b 50%,#a3151c)!important;color:#fff!important;box-shadow:inset 0 1px #ffffff40,0 8px 20px -8px #e1251bcc!important}
+.customer-account-tiles{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.customer-account-tiles button{position:relative;overflow:hidden}
+.customer-account-tiles button b{font:400 22px/1.1 Anton,Impact,sans-serif;letter-spacing:.02em;color:#fff}
+.customer-account-tiles button svg{width:34px!important;height:34px!important;padding:7px;border-radius:50%;background:#e9b85a1f;color:#e9b85a!important}
+.customer-account-last{grid-template-columns:1fr auto;align-items:center;border-color:#e9b85a44!important;background:linear-gradient(135deg,#e1251b1f,#ffffff06)!important}
+.customer-account-last>span{grid-column:1/-1;color:#e9b85a!important;text-transform:uppercase;letter-spacing:.14em;font-weight:700}
+.customer-account-last>b{font:400 24px/1 Anton,Impact,sans-serif!important;color:#fff}
+.customer-account-last>em{grid-row:2;grid-column:2;font-style:normal}
+.customer-account-last>button{grid-column:1/-1}
+@media(max-width:640px){
+  .customer-account-nav{display:flex!important;overflow-x:auto;border-radius:18px}
+  .customer-account-nav button{flex:0 0 auto;padding:9px 14px!important}
+  .customer-account-tiles{grid-template-columns:1fr!important}
+  .customer-account-tiles button{min-height:auto!important;flex-direction:row!important;align-items:center!important}
+  .customer-account-welcome strong{font-size:24px!important}
+  .customer-account-welcome:after{font-size:44px}
+}
